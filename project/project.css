@@ -109,11 +109,7 @@
 /* Team */
 .team { display: grid; grid-template-columns: 1.25fr 1fr; gap: 40px 80px; padding-top: clamp(64px, 8vw, 110px); padding-bottom: clamp(64px, 8vw, 110px); }
 .project .team h2 { font-size: clamp(28px, 3vw, 40px); }
-.team dl { margin: 24px 0 0; }
-.team dl div { padding: 14px 0; border-top: 1px solid var(--line); }
-.team dt { color: var(--quiet); font-size: 15px; }
-.team dd { margin: 0; font-weight: 600; }
-.team aside p { margin: 0; font-size: 20px; }
+.team p { margin: 0; font-size: 20px; }
 .team aside .button { margin-top: 26px; }
 
 @media (max-width: 1000px) {

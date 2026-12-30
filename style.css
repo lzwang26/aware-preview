@@ -25,6 +25,7 @@ main.wide { max-width: 1120px; }
 main.home { max-width: none; padding: 0; }
 footer { padding: 44px 20px 40px; background: var(--deep); color: #b9d8d2; font-size: 15px; text-align: center; }
 footer p { margin: 0 auto; max-width: 720px; }
+footer a { color: #fff; }
 footer .mark { margin-bottom: 10px; color: #fff; font: 800 30px/1 var(--display); }
 .draft { margin: 0; padding: 9px 20px; color: var(--ink); background: var(--pollen); font-weight: 600; font-size: 15px; text-align: center; }
 .draft a { color: inherit; }
