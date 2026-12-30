@@ -17,10 +17,10 @@ const day = $("day"), play = $("play-days");
 const dots = [...document.querySelectorAll(".pattern .dot")].map((c) => ({ c, y: c.dataset.y.split(" ").map(Number) }));
 const stages = [...document.querySelectorAll(".stages button")];
 const NOTICED = 20, ILL = 23, LAST = 26;
-const says = (d) => d === 9 ? "Heart rate jumped for one day. That could be exercise. One change alone does not mean an infection."
-  : d < 15 ? "Learning the usual range of each signal."
+const says = (d) => d === 9 ? "A jump on one day. That could be exercise. One change alone does not mean an infection."
+  : d < 15 ? "Learning your usual range."
   : d < NOTICED ? "Comparing each day with the usual range. Nothing stands out."
-  : d === NOTICED ? "Several signals have left their usual range. The algorithm notices."
+  : d === NOTICED ? "The line has left the usual range. The algorithm notices."
   : d < ILL ? "The person still feels fine. This is when an early warning could help."
   : "In this example, the change was noticed 3 days before symptoms began.";
 let at = LAST, timer = 0;
