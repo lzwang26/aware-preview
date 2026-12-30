@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.800 --> 00:00:02.611
+Can a watch spot sickness early?
+
+00:00:02.611 --> 00:00:05.270
+That is what the AWARE study wants to find out.
+
+00:00:07.000 --> 00:00:12.036
+Meet the CityBee watch. It was developed by our lab, City@UMD, at the
+
+00:00:12.036 --> 00:00:13.715
+University of Maryland.
+
+00:00:14.600 --> 00:00:16.671
+The CityBee watch measures your body:
+
+00:00:16.671 --> 00:00:20.533
+your heart, your breathing, your skin temperature, and your movement.
+
+00:00:21.200 --> 00:00:26.102
+But unlike most commercial watches, it also measures the environment around
+
+00:00:26.102 --> 00:00:30.546
+you: carbon dioxide, air temperature, humidity, light, and loudness.
+
+00:00:32.400 --> 00:00:34.157
+Take your pulse, for example.
+
+00:00:34.157 --> 00:00:36.458
+The watch shines light into your skin.
+
+00:00:36.458 --> 00:00:40.396
+With each heartbeat, the amount of light that comes back changes.
+
+00:00:42.000 --> 00:00:45.742
+From that one signal, we can find your heart rate, the time between your
+
+00:00:45.742 --> 00:00:47.613
+heartbeats, and even your breathing.
+
+00:00:51.400 --> 00:00:54.135
+Carbon dioxide, or CO2, adds another clue.
+
+00:00:54.135 --> 00:00:58.564
+We all breathe it out, so it builds up when people share indoor air.
+
+00:00:59.400 --> 00:01:03.739
+If someone in the room is sick, their breath may carry viruses, too.
+
+00:01:03.739 --> 00:01:08.333
+So a high CO2 level may show that you were exposed to an airborne virus.
+
+00:01:10.400 --> 00:01:14.927
+First, the algorithm learns your usual pattern, because everyone's normal is
+
+00:01:14.927 --> 00:01:15.523
+different.
+
+00:01:16.500 --> 00:01:18.527
+Then, it looks for a subtle shift.
+
+00:01:18.527 --> 00:01:22.403
+A change from your own pattern may be an early sign of infection.
+
+00:01:23.900 --> 00:01:27.981
+But exercise, poor sleep, and alcohol can shift your signals, too.
+
+00:01:29.300 --> 00:01:30.837
+This study has two goals:
+
+00:01:30.837 --> 00:01:35.323
+to help the algorithm tell the difference, and to make early detection of
+
+00:01:35.323 --> 00:01:37.474
+airborne virus infections reliable.
+
+00:01:39.000 --> 00:01:40.666
+Imagine what that could mean.
+
+00:01:40.666 --> 00:01:44.801
+People who know sooner can test sooner, stay home, and get care earlier.
+
+00:01:45.600 --> 00:01:50.147
+That could slow the spread of viruses, and help protect families, schools,
+
+00:01:50.147 --> 00:01:51.744
+workplaces, and hospitals.
+
+00:01:53.800 --> 00:01:57.945
+AWARE is working toward a future where public health starts on your wrist, and
+
+00:01:57.945 --> 00:02:00.496
+communities can stay ahead of the next outbreak.

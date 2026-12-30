@@ -1,0 +1,142 @@
+/* The AWARE project page. Dark rooms for the film and pictures, light rooms for reading. */
+.project header { padding-left: var(--side); padding-right: var(--side); background: #031516; }
+.project header nav { display: flex; flex-wrap: wrap; gap: 6px 26px; }
+.project header nav a { color: #dcefeb; font-weight: 600; text-decoration: none; }
+.project header nav a:hover { color: #fff; text-decoration: underline; }
+.project { --side: max(clamp(20px, 4vw, 56px), (100vw - 1440px) / 2 + 56px); }
+.wrap { padding-left: var(--side); padding-right: var(--side); }
+.project .home h2, .project main h2 { margin: 0 0 18px; font-size: clamp(32px, 4vw, 54px); line-height: 1.04; }
+.project .note { margin: 14px 0 0; font-size: 15px; }
+.project section[id] { scroll-margin-top: 12px; }
+
+/* Opening shot */
+.open { position: relative; overflow: hidden; color: #fff; background: #031516; }
+.open video { display: block; width: 100%; aspect-ratio: 1920 / 804; object-fit: cover; }
+.open .over { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: flex-start; padding: clamp(20px, 3.4vw, 60px) var(--side); }
+.open h1 { margin: 0 0 0 -.04em; font-size: clamp(70px, 13.2vw, 230px); font-weight: 800; line-height: .8; letter-spacing: -.055em; }
+.open .name { max-width: 24em; margin: clamp(16px, 2.2vw, 36px) 0 0; font-size: clamp(17px, 1.75vw, 28px); font-weight: 650; line-height: 1.3; text-wrap: balance; }
+.open .lead { margin: 8px 0 0; color: #c7e2dc; font-size: clamp(16px, 1.4vw, 22px); }
+.open .actions { gap: 14px; margin-top: auto; }
+.open .button { margin-top: 0; }
+.project .button.clear { padding: 15px 34px; color: #fff; background: #03151699; border-color: #fff; font-size: 19px; }
+.project .button.clear:hover { color: var(--deep); background: #fff; }
+
+/* Film */
+.film { padding: clamp(48px, 7vw, 96px) 0; color: #dcefeb; background: linear-gradient(#031516, #092b2e); }
+.film h2 { color: #fff; }
+.film video { display: block; width: 100%; height: auto; background: #000; border-radius: 6px; box-shadow: 0 0 120px #14666a88; }
+.film .note { color: #b9d8d2; }
+.film details { max-width: 760px; margin-top: 36px; }
+.film summary { font-weight: 650; cursor: pointer; }
+.film details p { margin: 12px 0; }
+
+/* Why */
+.why { display: grid; grid-template-columns: 1.15fr 1fr; gap: 24px 80px; padding-top: clamp(64px, 9vw, 130px); padding-bottom: clamp(64px, 9vw, 130px); }
+.project .why h2 { margin: 0; font-size: clamp(36px, 5vw, 70px); line-height: 1; }
+.why p { margin: 0 0 16px; font-size: 21px; line-height: 1.5; }
+
+/* Pictures with words on them */
+.citybee, .community { position: relative; overflow: hidden; color: #fff; background: #031516; }
+.citybee img, .community img { display: block; width: 100%; height: auto; }
+.citybee img { min-height: 640px; object-fit: cover; object-position: 0 50%; }
+.citybee .over { position: absolute; top: 0; right: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center; width: 54%; padding: 32px clamp(20px, 4vw, 72px) 32px 9%; background: linear-gradient(90deg, #03151600, #031516e0 22%); }
+.citybee p { max-width: 28em; margin: 0; font-size: 20px; }
+.senses { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; max-width: 560px; margin-top: 26px; }
+.senses h3 { margin: 0 0 8px; font-size: 22px; }
+.senses div:first-child h3 { color: #ff9478; }
+.senses div:last-child h3 { color: var(--cool); }
+.senses ul { margin: 0; padding: 0; list-style: none; }
+.senses li { margin: 0; padding: 7px 0; border-top: 1px solid #ffffff38; }
+
+/* Signals and infection */
+.link { padding-top: clamp(64px, 8vw, 120px); padding-bottom: clamp(56px, 7vw, 100px); }
+.project .link h2 { max-width: 17em; }
+.link .lead { max-width: 36em; margin: 0; }
+.course { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; margin: 44px 0 0; padding: 0; list-style: none; background: linear-gradient(90deg, var(--cool), var(--pollen) 60%, var(--coral)) 0 17px / 100% 5px no-repeat; }
+.course li { margin: 0; }
+.course li::before { content: ""; display: block; width: 27px; height: 27px; margin-bottom: 14px; border: 6px solid #fff; border-radius: 50%; background: var(--pine); box-shadow: 0 0 0 3px var(--pine); transform: scale(.8); transform-origin: 0 50%; }
+.course strong { display: block; font: 700 22px/1.25 var(--display); }
+.course span { color: var(--quiet); }
+.sides { display: grid; grid-template-columns: 1fr 1fr; gap: 40px clamp(28px, 5vw, 80px); margin-top: 60px; }
+.sides img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.sides h3 { margin: 24px 0 10px; font-size: clamp(23px, 2.1vw, 30px); line-height: 1.15; }
+.sides p { max-width: 34em; margin: 0; font-size: 19px; }
+
+/* Algorithm */
+.pattern { padding: clamp(64px, 8vw, 120px) 0; background: var(--mint); }
+.project .pattern h2 { max-width: 19em; }
+.explain { display: grid; grid-template-columns: minmax(300px, 5fr) 11fr; gap: 28px clamp(28px, 4vw, 64px); margin-top: 34px; }
+.stages { display: grid; align-content: start; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.stages li { margin: 0; }
+.project .stages button { display: block; width: 100%; min-height: 0; margin: 0; padding: 16px 20px; color: var(--ink); background: none; border: 0; border-radius: 10px; font-weight: 450; text-align: left; }
+.stages strong { display: block; margin-bottom: 4px; font: 700 23px/1.2 var(--display); }
+.project .stages button:hover { background: #ffffff80; }
+.project .stages button[aria-current] { background: #fff; }
+.pattern figure { margin: 0; }
+.pattern svg { display: block; width: 100%; height: auto; overflow: visible; }
+.band { fill: #a9dfcd; opacity: .8; }
+.early { fill: #ffd166; opacity: .55; }
+.lane, .mark text { fill: var(--spruce); font: 650 24px "Figtree", "Segoe UI", sans-serif; }
+.line { fill: none; stroke: url(#heat); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.mark { transition: opacity .3s; }
+.mark.off { opacity: 0; }
+.mark path { stroke: var(--spruce); stroke-width: 3; }
+.mark.ill path { stroke: #c4320f; stroke-dasharray: 3 9; stroke-linecap: round; }
+.mark.ill text { fill: #b32c0c; }
+.dot { fill: var(--pine); stroke: #fff; stroke-width: 4; }
+.dot.shift { fill: #e8431f; }
+.player { display: flex; align-items: center; gap: 22px; margin-top: 20px; }
+.project .player button { flex: none; width: 104px; margin: 0; background: none; }
+.project .player button:hover { background: #fff; }
+.player label { flex: 1; display: grid; grid-template-columns: 84px 1fr; align-items: center; gap: 14px; }
+.player output { font: 750 24px/1 var(--display); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.player input { width: 100%; height: 44px; margin: 0; accent-color: var(--pine); cursor: pointer; }
+.pattern figcaption { min-height: 2.6em; margin-top: 10px; font: 650 clamp(19px, 1.7vw, 24px)/1.3 var(--display); }
+.pattern .note { max-width: 62em; margin-top: 22px; color: var(--quiet); }
+
+/* Goals */
+.goals { padding-top: clamp(64px, 8vw, 120px); padding-bottom: clamp(64px, 8vw, 120px); }
+.goals > div { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 80px; margin-top: 30px; }
+.goals h3 { margin: 0 0 10px; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.12; }
+.goals p { margin: 0; font-size: 19px; }
+
+.community { display: flex; flex-direction: column-reverse; }
+.community .over { position: relative; padding: clamp(56px, 7vw, 110px) var(--side) 0; }
+.community img { margin-top: -3%; -webkit-mask-image: linear-gradient(transparent, #000 22%); mask-image: linear-gradient(transparent, #000 22%); }
+.project .community h2 { max-width: 17em; margin-bottom: 12px; }
+.community p { max-width: 42em; margin: 0; font-size: 19px; }
+
+/* Team */
+.team { display: grid; grid-template-columns: 1.25fr 1fr; gap: 40px 80px; padding-top: clamp(64px, 8vw, 110px); padding-bottom: clamp(64px, 8vw, 110px); }
+.project .team h2 { font-size: clamp(28px, 3vw, 40px); }
+.team dl { margin: 24px 0 0; }
+.team dl div { padding: 14px 0; border-top: 1px solid var(--line); }
+.team dt { color: var(--quiet); font-size: 15px; }
+.team dd { margin: 0; font-weight: 600; }
+.team aside p { margin: 0; font-size: 20px; }
+.team aside .button { margin-top: 26px; }
+
+@media (max-width: 1000px) {
+  .why, .team, .explain, .sides { grid-template-columns: 1fr; }
+  .course { grid-template-columns: 1fr 1fr; background: none; }
+  .citybee .over { position: static; width: auto; padding: 36px clamp(20px, 4vw, 56px) 52px; background: none; }
+  .citybee img { min-height: 0; aspect-ratio: 1.35; }
+}
+@media (max-width: 860px) {
+  .open { display: flex; flex-direction: column-reverse; }
+  .open .over { position: static; padding-top: 34px; padding-bottom: 18px; }
+  .open h1 { font-size: 25vw; }
+  .open .actions { margin-top: 24px; }
+  .open video { aspect-ratio: 1.25; object-position: 78% 50%; }
+  .goals > div { grid-template-columns: 1fr; }
+  .project header nav { gap: 4px 20px; }
+  .lane { font-size: 40px; }
+  .mark text { font-size: 37px; }
+  .line { stroke-width: 10; }
+  .dot { r: 15px; }
+  .player { gap: 12px; }
+  .project .player button { width: 84px; padding-left: 0; padding-right: 0; }
+  .player label { grid-template-columns: 72px 1fr; gap: 8px; }
+  .player output { font-size: 20px; }
+  .pattern figcaption { min-height: 5.2em; }
+}
